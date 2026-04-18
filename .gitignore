@@ -1,0 +1,39 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Model downloads (huge files)
+models/
+*.bin
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+# HuggingFace cache
+~/.cache/huggingface/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
